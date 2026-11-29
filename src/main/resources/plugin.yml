@@ -1,6 +1,6 @@
 name: AyanshmcPaperBridge
 version: 1.0.0
 main: com.ayanshmc.bridge.PaperBridge
-api-version: '1.21'
+api-version: '26.3'
 author: AyanshMC
 description: AyanshMC AI Server Manager Bridge
